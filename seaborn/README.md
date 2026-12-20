@@ -32,3 +32,19 @@
 
 ### Task 4 - Total Revenue by Area
 ![Task 4](sb2_4.png)
+
+---
+
+## Session 3 - Distribution Plots (Histplot, Kdeplot)
+
+### Task 1 - Auto-Rickshaw Fare Distribution
+![Task 1](sb3_1.png)
+
+### Task 2 - KDE Bandwidth Comparison
+![Task 2](sb3_2.png)
+
+### Task 3 - Histogram and KDE Comparison
+![Task 3](sb3_3.png)
+
+### Task 4 - Fare Distribution by Time Slot with Medians
+![Task 4](sb3_4.png)
