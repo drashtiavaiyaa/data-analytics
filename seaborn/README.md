@@ -16,3 +16,19 @@
 
 ### Task 4 - Final Sales Report
 ![Task 4](sb1_5.png)
+
+---
+
+## Session 2 - Categorical Visuals (Countplot, Barplot)
+
+### Task 1 - Tiffin Orders by Meal Type
+![Task 1](sb2_1.png)
+
+### Task 2 - Orders by Area and Plan Type
+![Task 2](sb2_2.png)
+
+### Task 3 - Mean vs Total Revenue by Meal Type
+![Task 3](sb2_3.png)
+
+### Task 4 - Total Revenue by Area
+![Task 4](sb2_4.png)
