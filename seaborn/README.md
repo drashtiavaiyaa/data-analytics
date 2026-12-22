@@ -112,3 +112,18 @@
 
 ### Task 4 - Ranked Correlation with MPG
 ![Task 4](sb7_4.png)
+---
+
+## Session 8 - Relational Plots (Scatter, Line, Regressions)
+
+### Task 1 - Monthly Electricity Consumption
+![Task 1](sb8_1.png)
+
+### Task 2 - Temperature vs Electricity Consumption
+![Task 2](sb8_2.png)
+
+### Task 3 - Year-wise Monthly Electricity Comparison
+![Task 3](sb8_3.png)
+
+### Task 4 - Final Electricity Consumption Report
+![Task 4](sb8_4.png)
