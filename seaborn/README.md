@@ -97,3 +97,18 @@
 
 ### Task 4 - Final Jointplot and Pearson Correlation
 ![Task 4](sb6_4.png)
+---
+
+## Session 7 - Heatmaps & Correlation Analysis
+
+### Task 1 - MPG Dataset and Basic Correlation Heatmap
+![Task 1](sb7_1.png)
+
+### Task 2 - Annotated Correlation Heatmap
+![Task 2](sb7_2.png)
+
+### Task 3 - Pearson vs Spearman Correlation
+![Task 3](sb7_3.png)
+
+### Task 4 - Ranked Correlation with MPG
+![Task 4](sb7_4.png)
