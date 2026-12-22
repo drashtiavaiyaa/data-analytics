@@ -127,3 +127,18 @@
 
 ### Task 4 - Final Electricity Consumption Report
 ![Task 4](sb8_4.png)
+---
+
+## Session 9 - Regression Plots (lmplot, regplot)
+
+### Task 1 - Study Hours vs Student Marks
+![Task 1](sb9_1.png)
+
+### Task 2 - Linear Regression vs LOWESS Smoothing
+![Task 2](sb9_2.png)
+
+### Task 3 - Faceted Regression Plots by Batch
+![Task 3](sb9_3.png)
+
+### Task 4 - Attendance vs Marks and Batch-wise Slopes
+![Task 4](sb9_4.png)
