@@ -163,3 +163,30 @@
 
 ### Task 4 - Corporate-Style Seaborn Theme
 ![Task 4](sb10_6.png)
+---
+
+## Session 11 - Exporting High-Quality Seaborn Charts
+
+### Task 1 - Corporate Theme and Barplot
+![Barplot](sb11_1.png)
+
+### Task 1 - Boxplot
+![Boxplot](sb11_2.png)
+
+### Task 1 - Histogram
+![Histogram](sb11_3.png)
+
+### Task 2 - DPI and File Size Comparison
+![Task 2](sb11_4.png)
+
+### Task 3 - SVG and PDF Export
+![Task 3](sb11_5.png)
+
+### Task 3 - SVG Quality Verification
+![SVG Verification](sb11_6.png)
+
+### Task 4 - Reusable Export Function and Summary
+![Task 4](sb11_7.png)
+
+---
+
