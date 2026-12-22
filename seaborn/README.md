@@ -64,3 +64,21 @@
 
 ### Task 4 - Log Price Transformation and Outlier Comparison
 ![Task 4](sb4_4.png)
+---
+
+## Session 5 - Pairplot (Multivariate Analysis)
+
+### Task 1 - Penguins Dataset and Basic Pairplot
+![Task 1](sb5_1.png)
+
+### Task 2 - Pairplot with Histogram Diagonals
+![Histogram](sb5_2.png)
+
+### Task 2 - Pairplot with KDE Diagonals
+![KDE](sb5_3.png)
+
+### Task 3 - Pairplot with Sex and Lower Triangle
+![Task 3](sb5_4.png)
+
+### Task 4 - Final Pairplot and Species-wise Mean
+![Task 4](sb5_5.png)
