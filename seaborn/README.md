@@ -48,3 +48,19 @@
 
 ### Task 4 - Fare Distribution by Time Slot with Medians
 ![Task 4](sb3_4.png)
+
+---
+
+## Session 4 - Boxplot & Violin Plot (Outlier Visualization)
+
+### Task 1 - Diamond Price Distribution by Cut
+![Task 1](sb4_1.png)
+
+### Task 2 - Outlier Detection Using IQR
+![Task 2](sb4_2.png)
+
+### Task 3 - Violin Plot vs Boxplot
+![Task 3](sb4_3.png)
+
+### Task 4 - Log Price Transformation and Outlier Comparison
+![Task 4](sb4_4.png)
