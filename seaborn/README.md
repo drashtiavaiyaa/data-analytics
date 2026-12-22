@@ -142,3 +142,24 @@
 
 ### Task 4 - Attendance vs Marks and Batch-wise Slopes
 ![Task 4](sb9_4.png)
+---
+
+## Session 10 - Advanced Seaborn Styling
+
+### Task 1 - Prepaid User Data and Basic Barplot
+![Task 1](sb10_1.png)
+
+### Task 2 - Deep, Muted and Colorblind Palettes
+![Task 2](sb10_2.png)
+
+### Task 3 - Notebook Context
+![Notebook Context](sb10_3.png)
+
+### Task 3 - Talk Context
+![Talk Context](sb10_4.png)
+
+### Task 3 - Poster Context
+![Poster Context](sb10_5.png)
+
+### Task 4 - Corporate-Style Seaborn Theme
+![Task 4](sb10_6.png)
