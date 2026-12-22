@@ -82,3 +82,18 @@
 
 ### Task 4 - Final Pairplot and Species-wise Mean
 ![Task 4](sb5_5.png)
+---
+
+## Session 6 - Jointplot (Scatter, Hexbin, KDE)
+
+### Task 1 - Two-Wheeler Listings and Scatter Jointplot
+![Task 1](sb6_1.png)
+
+### Task 2 - Hexbin Jointplot
+![Task 2](sb6_2.png)
+
+### Task 3 - KDE Jointplot by Ownership
+![Task 3](sb6_3.png)
+
+### Task 4 - Final Jointplot and Pearson Correlation
+![Task 4](sb6_4.png)
