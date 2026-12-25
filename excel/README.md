@@ -10,6 +10,7 @@ data analysis, reporting and spreadsheet management.
 | 01 | Excel Interface, Layout & Data Types | [Open Workbook](two_wheeler_listings.xlsx) |
 | 03 | Sorting, Basic & Advanced Filtering | [Open Workbook](fest_registrations.xlsx) |
 | 05 | Text Functions (Part 1) | [Open Workbook](upi_transactions.xlsx) |
+| 06 | Text Functions (Part 2) | [Open Workbook](upi_transactions.xlsx) |
 
 ---
 
@@ -184,5 +185,48 @@ formatted date and masked transaction ID. Used TEXT to
 display the amounts and dates in a consistent format.
 
 ![Payment receipts](ex5_4.png)
+
+---
+## Session 06 – Text Functions (Part 2)
+
+Continued working with the UPI transaction dataset from
+Session 5. This session focused on cleaning inconsistent
+names, city names and payment remarks.
+
+**Workbook:** [upi_transactions.xlsx](upi_transactions.xlsx)
+
+### Task 1 – Preparing Text Data
+
+Added payer names, cities and payment remarks containing
+extra spaces, inconsistent capitalization, special characters
+and line breaks.
+
+![Original text data](ex6_1.png)
+
+### Task 2 – Cleaning Payer Names
+
+Used TRIM and PROPER to remove unnecessary spaces and
+correct the capitalization of payer names. Compared the
+length of each name before and after cleaning using LEN.
+
+![Cleaned payer names](ex6_2.png)
+
+### Task 3 – Cleaning Remarks and Cities
+
+Used CLEAN and SUBSTITUTE to remove unwanted characters
+and replace Rs. with INR. Converted city names to uppercase
+using UPPER and checked for remaining line breaks.
+
+![Cleaned remarks and cities](ex6_3.png)
+
+### Task 4 – Unique Payer Names
+
+Combined the text cleaning functions, saved the cleaned
+names as values and extracted 12 unique payer names.
+
+![Unique payer names](ex6_4.png)
+
+Used UNIQUE instead of the Advanced Filter option because
+the latter is unavailable in Excel Online.
 
 ---
