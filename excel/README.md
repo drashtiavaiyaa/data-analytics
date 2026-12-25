@@ -11,6 +11,7 @@ data analysis, reporting and spreadsheet management.
 | 03 | Sorting, Basic & Advanced Filtering | [Open Workbook](fest_registrations.xlsx) |
 | 05 | Text Functions (Part 1) | [Open Workbook](upi_transactions.xlsx) |
 | 06 | Text Functions (Part 2) | [Open Workbook](upi_transactions.xlsx) |
+| 07 | Date & Time Functions | [Open Workbook](gym_members.xlsx) |
 
 ---
 
@@ -228,5 +229,55 @@ names as values and extracted 12 unique payer names.
 
 Used UNIQUE instead of the Advanced Filter option because
 the latter is unavailable in Excel Online.
+
+---
+## Session 07 – Date & Time Functions
+
+Worked with a fictional dataset of 50 gym members to calculate
+ages, membership duration, expiry dates and working days.
+
+**Workbook:** [gym_members.xlsx](gym_members.xlsx)
+
+### Task 1 – Membership Data
+
+Created a dataset with joining dates, dates of birth,
+membership plans, last visits and personal training details.
+
+![Gym membership data](ex7_1.png)
+
+### Task 2 – Date Calculations
+
+Calculated age and membership tenure using DATEDIF.
+Extracted the birth month, joining year and joining day
+using MONTH, YEAR and DAY. Displayed the current date
+and time using NOW.
+
+![Date calculations](ex7_2.png)
+
+### Task 3 – Membership Expiry
+
+Used EOMONTH to calculate membership expiry dates and
+TODAY to calculate the remaining days.
+
+![Membership expiry calculations](ex7_3.png)
+
+Created a separate sheet for upcoming expiries, sorted
+by the remaining days. Only two memberships had upcoming
+expiry dates at the time of completing this assignment.
+
+![Upcoming expiries](ex7_expiry.png)
+
+### Task 4 – Working Days
+
+Created a list of five sample holiday dates.
+
+![Holiday dates](ex7_holidays.png)
+
+Used NETWORKDAYS to calculate the working days between
+joining and the first personal training session, excluding
+weekends and listed holidays. Calculated the average
+waiting time using AVERAGE.
+
+![PT waiting days](ex7_4.png)
 
 ---
