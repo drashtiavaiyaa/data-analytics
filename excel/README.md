@@ -9,6 +9,7 @@ data analysis, reporting and spreadsheet management.
 |---|---|---|
 | 01 | Excel Interface, Layout & Data Types | [Open Workbook](two_wheeler_listings.xlsx) |
 | 03 | Sorting, Basic & Advanced Filtering | [Open Workbook](fest_registrations.xlsx) |
+| 05 | Text Functions (Part 1) | [Open Workbook](upi_transactions.xlsx) |
 
 ---
 
@@ -141,5 +142,47 @@ student names, colleges and fees.
 
 The FILTER function was used as an alternative to the
 Advanced Filter dialog, which is unavailable in Excel Online.
+
+---
+
+
+## Session 05 – Text Functions (Part 1)
+
+In this session, I worked with 60 fictional UPI transactions
+to practise extracting, masking and formatting text in Excel.
+
+**Workbook:** [upi_transactions.xlsx](upi_transactions.xlsx)
+
+### Task 1 – Transaction Data
+
+Created a dataset containing transaction IDs, payment
+amounts and transaction dates.
+
+![Transaction data](ex5_1.png)
+
+### Task 2 – Extracting Transaction Details
+
+Used MID and RIGHT to extract the state code, year,
+serial number and bank code. Converted the serial number
+into a numeric value using VALUE and checked the length
+of each transaction ID using LEN.
+
+![Extracted details](ex5_2.png)
+
+### Task 3 – Masking Transaction IDs
+
+Replaced the six-digit serial number with X characters
+using LEFT, RIGHT and REPT while keeping the remaining
+parts of the transaction ID unchanged.
+
+![Masked transaction IDs](ex5_3.png)
+
+### Task 4 – Payment Receipts
+
+Generated payment receipts using the transaction amount,
+formatted date and masked transaction ID. Used TEXT to
+display the amounts and dates in a consistent format.
+
+![Payment receipts](ex5_4.png)
 
 ---
