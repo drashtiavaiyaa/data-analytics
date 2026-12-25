@@ -8,6 +8,7 @@ data analysis, reporting and spreadsheet management.
 | Session | Topic | Workbook |
 |---|---|---|
 | 01 | Excel Interface, Layout & Data Types | [Open Workbook](two_wheeler_listings.xlsx) |
+| 03 | Sorting, Basic & Advanced Filtering | [Open Workbook](fest_registrations.xlsx) |
 
 ---
 
@@ -94,5 +95,51 @@ Calculated the final vehicle price by applying a fixed
 Microsoft Excel Online was used for this assignment.
 Desktop-specific Quick Access Toolbar customization and
 R1C1 reference mode remain pending.
+
+---
+## Session 03 – Sorting, Basic & Advanced Filtering
+
+For this session, I created a college fest registration dataset
+with 80 entries, including student names, colleges, events,
+team sizes, registration fees and dates.
+
+**Workbook:** [fest_registrations.xlsx](fest_registrations.xlsx)
+
+### Task 1 – Dataset Preparation
+
+Created 80 registrations using Excel formulas and inserted
+six blank rows for the filtering exercise.
+
+![Registration dataset](ex3_1.png)
+
+### Task 2 – Removing Blank Rows
+
+Used AutoFilter to identify and remove the six blank rows.
+Verified that 80 registrations remained in the dataset.
+
+![Row count](row_count.png)
+
+### Task 3 – Sorting
+
+Created a separate worksheet and sorted the data by college
+and event in alphabetical order, followed by registration
+fees from highest to lowest.
+
+![Sort settings](ex3_sort.png)
+
+![Sorted data](ex3_3.png)
+
+### Task 4 – Filtering Coding Registrations
+
+Created a criteria sheet for the Coding event and extracted
+13 matching registrations with their registration IDs,
+student names, colleges and fees.
+
+![Criteria](ex3_criteria.png)
+
+![Coding registrations](ex3_4.png)
+
+The FILTER function was used as an alternative to the
+Advanced Filter dialog, which is unavailable in Excel Online.
 
 ---
