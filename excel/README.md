@@ -14,6 +14,7 @@ data analysis, reporting and spreadsheet management.
 | 07 | Date & Time Functions | [Open Workbook](gym_members.xlsx) |
 | 08 | Logical Functions | [Open Workbook](gym_retention.xlsx) |
 | 09 | Lookup Functions (Part 1) | [Open Workbook](society_power.xlsx) |
+| 10 | Modern Lookup Functions (XLOOKUP) | [Open Workbook](society_xlookup.xlsx) |
 
 ---
 
@@ -380,3 +381,32 @@ added them to the electricity bills to calculate total dues.
 ![Total dues](ex9_4.png)
 
 ---
+---
+
+## Session 10 - Modern Lookup Functions (XLOOKUP)
+
+[Download Excel Workbook](society_xlookup.xlsx)
+
+### Task 1 - Meter Reading History
+
+Created 120 meter readings for 40 flats with different reading dates and electricity consumption values.
+
+![Meter History](ex10_1.png)
+
+### Task 2 - Latest Meter Reading
+
+Used XLOOKUP to find the most recent meter reading for each flat and handled missing flat numbers.
+
+![Latest Reading](ex10_2.png)
+
+### Task 3 - Reverse Lookup
+
+Retrieved flat numbers using owner names and handled names that were not found.
+
+![Reverse Lookup](ex10_3.png)
+
+### Task 4 - Tariff Calculation
+
+Calculated electricity charges using XLOOKUP and compared them with the existing VLOOKUP calculations.
+
+![Tariff Comparison](ex10_4.png)
