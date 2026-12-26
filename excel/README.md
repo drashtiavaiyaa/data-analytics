@@ -18,6 +18,7 @@ data analysis, reporting and spreadsheet management.
 | 11 | Advanced Lookup - INDEX & MATCH | [Open Workbook](society_index.xlsx) |
 | 12 | Conditional Formatting | [Open Workbook](nbfc_loans.xlsx) |
 | 13 | Pivot Tables (Part 1: Basics) | [Open Workbook](tiffin_orders.xlsx) |
+| 14 | Pivot Tables (Part 2: Advanced Features) | [Open Workbook](tiffin_advanced.xlsx) |
 
 ---
 
@@ -511,3 +512,36 @@ Summarized order counts, average ratings and total revenue by delivery person us
 Created a PivotTable showing order counts by area and meal type, sorted by grand total in descending order.
 
 ![Order Summary PivotTable](ex13_4.png)
+---
+
+## Session 14 – Pivot Tables (Part 2: Advanced Features)
+
+### Overview
+Advanced PivotTable analysis of tiffin service orders using monthly and quarterly summaries, revenue calculations, slicers and drill-down analysis.
+
+### Workbook
+[Open Excel Workbook](tiffin_advanced.xlsx)
+
+### Task 1 – Monthly Revenue Analysis
+Summarized revenue by year and month using a PivotTable.
+
+![Monthly Revenue](ex14_1.png)
+
+### Task 2 – Quarterly Revenue Analysis
+Analyzed quarterly revenue across different meal types.
+
+![Quarterly Revenue](quarterly_trend.png)
+
+### Task 3 – Revenue per Meal
+Calculated revenue per meal using total revenue divided by total quantity. Worksheet formulas were used as an alternative to the Calculated Field feature in Excel Online.
+
+![Revenue per Meal](ex14_3.png)
+
+### Task 4 – Slicers and Drill-down
+Applied area and meal type slicers to filter orders for Satellite and Veg.
+
+![Slicer Analysis](ex14_4.png)
+
+Extracted detailed order records using PivotTable drill-down.
+
+![Drill-down Details](ex14_5.png)
