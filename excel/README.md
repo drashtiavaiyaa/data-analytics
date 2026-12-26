@@ -17,6 +17,7 @@ data analysis, reporting and spreadsheet management.
 | 10 | Modern Lookup Functions (XLOOKUP) | [Open Workbook](society_xlookup.xlsx) |
 | 11 | Advanced Lookup - INDEX & MATCH | [Open Workbook](society_index.xlsx) |
 | 12 | Conditional Formatting | [Open Workbook](nbfc_loans.xlsx) |
+| 13 | Pivot Tables (Part 1: Basics) | [Open Workbook](tiffin_orders.xlsx) |
 
 ---
 
@@ -475,3 +476,38 @@ Applied conditional formatting techniques to a dataset of 60 fictional NBFC loan
 Custom traffic-light thresholds were implemented using an IF formula due to Excel Online limitations.
 
 ---
+---
+
+## Session 13 – Pivot Tables (Part 1: Basics)
+
+### Overview
+
+Analyzed 400 tiffin orders using PivotTables to summarize revenue, delivery performance and order distribution across Ahmedabad.
+
+### Workbook
+
+[Open Excel Workbook](tiffin_orders.xlsx)
+
+### Task 1 – Orders Dataset
+
+Created a dataset of 400 tiffin orders containing order dates, areas, meal types, subscription plans, quantities, revenue, delivery personnel and ratings.
+
+![Orders Dataset](ex13_1.png)
+
+### Task 2 – Area and Meal Revenue Analysis
+
+Created a PivotTable summarizing revenue by area and meal type. Verified the grand total of ₹1,200,240 against the original dataset.
+
+![Area and Meal PivotTable](ex13_2.png)
+
+### Task 3 – Delivery Performance
+
+Summarized order counts, average ratings and total revenue by delivery person using the Monthly plan filter.
+
+![Delivery Performance PivotTable](ex13_3.png)
+
+### Task 4 – Order Summary
+
+Created a PivotTable showing order counts by area and meal type, sorted by grand total in descending order.
+
+![Order Summary PivotTable](ex13_4.png)
