@@ -13,6 +13,7 @@ data analysis, reporting and spreadsheet management.
 | 06 | Text Functions (Part 2) | [Open Workbook](upi_transactions.xlsx) |
 | 07 | Date & Time Functions | [Open Workbook](gym_members.xlsx) |
 | 08 | Logical Functions | [Open Workbook](gym_retention.xlsx) |
+| 09 | Lookup Functions (Part 1) | [Open Workbook](society_power.xlsx) |
 
 ---
 
@@ -323,5 +324,59 @@ Out of 50 members, 44 were identified for follow-up calls,
 accounting for 88% of the dataset.
 
 ![Filtered retention list](retention_count.png)
+
+---
+## Session 09 – Lookup Functions (Part 1)
+
+Worked with electricity consumption data for 40 flats in
+a fictional housing society to calculate electricity bills,
+maintenance charges and total outstanding dues.
+
+**Workbook:** [society_power.xlsx](society_power.xlsx)
+
+### Task 1 – Electricity Consumption Data
+
+Created a dataset containing flat numbers, blocks, flat
+types, owner names and electricity consumption.
+
+![Electricity readings](ex9_1.png)
+
+Prepared a tariff table with different rates based on
+the number of units consumed.
+
+![Tariff table](ex9_tariff.png)
+
+### Task 2 – Electricity Bill Calculation
+
+Used approximate-match VLOOKUP to find the applicable
+electricity rate and calculate the bill for each flat.
+
+![Bill calculations](ex9_2.png)
+
+Tested the formula with 100, 101, 300 and 301 units
+to check the tariff boundaries.
+
+![Boundary tests](ex9_test.png)
+
+### Task 3 – Exact-Match VLOOKUP
+
+Created a lookup panel to find an owner's name using
+the flat number. Also demonstrated the limitation of
+VLOOKUP when attempting to retrieve data from a column
+to the left of the lookup column.
+
+![Lookup panel](ex9_3.png)
+
+### Task 4 – Maintenance Charges
+
+Created a horizontal table containing sample maintenance
+charges for 1BHK, 2BHK and 3BHK flats.
+
+![Maintenance table](ex9_maintenance.png)
+
+Used HLOOKUP to retrieve the maintenance charges and
+added them to the electricity bills to calculate total dues.
+
+![Total dues](ex9_4.png)
 
 ---
