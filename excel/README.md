@@ -12,6 +12,7 @@ data analysis, reporting and spreadsheet management.
 | 05 | Text Functions (Part 1) | [Open Workbook](upi_transactions.xlsx) |
 | 06 | Text Functions (Part 2) | [Open Workbook](upi_transactions.xlsx) |
 | 07 | Date & Time Functions | [Open Workbook](gym_members.xlsx) |
+| 08 | Logical Functions | [Open Workbook](gym_retention.xlsx) |
 
 ---
 
@@ -279,5 +280,48 @@ weekends and listed holidays. Calculated the average
 waiting time using AVERAGE.
 
 ![PT waiting days](ex7_4.png)
+
+---
+## Session 08 – Logical Functions
+
+Continued working with the gym membership dataset from
+Session 7 to identify membership status, renewal discounts
+and members who need follow-up calls.
+
+**Workbook:** [gym_retention.xlsx](gym_retention.xlsx)
+
+### Task 1 – Membership Status and Tier
+
+Used IF to identify active and expired memberships.
+Applied nested IF to classify members into Gold, Silver,
+Bronze and New categories based on their tenure.
+
+![Membership status and tier](ex8_1.png)
+
+### Task 2 – Renewal Offers
+
+Calculated the number of days since each member's last
+visit and used IFS to assign renewal discounts ranging
+from 5% to 20%. Tested all four discount conditions.
+
+![Renewal offers](ex8_2.png)
+
+### Task 3 – Retention Call Flags
+
+Used AND and OR to identify members who need follow-up
+calls. Applied XOR to check whether a member belongs
+to exactly one of the PT and online membership categories.
+
+![Logical function results](ex8_3.png)
+
+### Task 4 – Retention List
+
+Created a separate retention list and applied AutoFilter
+to display members with a TRUE call flag.
+
+Out of 50 members, 44 were identified for follow-up calls,
+accounting for 88% of the dataset.
+
+![Filtered retention list](retention_count.png)
 
 ---
