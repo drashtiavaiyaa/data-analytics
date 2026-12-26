@@ -15,6 +15,7 @@ data analysis, reporting and spreadsheet management.
 | 08 | Logical Functions | [Open Workbook](gym_retention.xlsx) |
 | 09 | Lookup Functions (Part 1) | [Open Workbook](society_power.xlsx) |
 | 10 | Modern Lookup Functions (XLOOKUP) | [Open Workbook](society_xlookup.xlsx) |
+| 11 | Advanced Lookup - INDEX & MATCH | [Open Workbook](society_index.xlsx) |
 
 ---
 
@@ -410,3 +411,32 @@ Retrieved flat numbers using owner names and handled names that were not found.
 Calculated electricity charges using XLOOKUP and compared them with the existing VLOOKUP calculations.
 
 ![Tariff Comparison](ex10_4.png)
+---
+
+## Session 11 - Advanced Lookup (INDEX & MATCH)
+
+[Download Excel Workbook](society_index.xlsx)
+
+### Task 1 - Monthly Usage Matrix
+
+Created a monthly electricity usage table for 40 flats from January to June.
+
+![Usage Matrix](ex11_1.png)
+
+### Task 2 - Two-Way Lookup
+
+Used INDEX and MATCH to find electricity consumption based on the selected flat number and month. Added dropdowns for both inputs.
+
+![Two-Way Lookup](ex11_2.png)
+
+### Task 3 - Left Lookup
+
+Retrieved flat numbers and blocks using owner names. Inserted a blank column to check whether the formulas continued working.
+
+![Left Lookup](ex11_3.png)
+
+### Task 4 - Peak Usage Month
+
+Used INDEX, MATCH and MAX to identify the month with the highest electricity consumption for each flat.
+
+![Peak Usage Month](ex11_4.png)
