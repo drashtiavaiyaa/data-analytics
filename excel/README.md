@@ -16,6 +16,7 @@ data analysis, reporting and spreadsheet management.
 | 09 | Lookup Functions (Part 1) | [Open Workbook](society_power.xlsx) |
 | 10 | Modern Lookup Functions (XLOOKUP) | [Open Workbook](society_xlookup.xlsx) |
 | 11 | Advanced Lookup - INDEX & MATCH | [Open Workbook](society_index.xlsx) |
+| 12 | Conditional Formatting | [Open Workbook](nbfc_loans.xlsx) |
 
 ---
 
@@ -440,3 +441,37 @@ Retrieved flat numbers and blocks using owner names. Inserted a blank column to 
 Used INDEX, MATCH and MAX to identify the month with the highest electricity consumption for each flat.
 
 ![Peak Usage Month](ex11_4.png)
+
+## Session 12 – Conditional Formatting
+
+### Overview
+Applied conditional formatting techniques to a dataset of 60 fictional NBFC loans.
+
+### Tasks
+- Created a dataset of 60 loan records.
+- Highlighted duplicate loan IDs.
+- Highlighted the top 5 principal amounts and bottom 5 credit scores.
+- Applied a three-colour credit score scale and traffic-light indicators.
+- Applied formula-based row highlighting based on collection targets.
+
+### Files
+- [Excel Workbook](nbfc_loans.xlsx)
+- [Task 1 Screenshot](ex12_1.png)
+- [Task 2 Screenshot](ex12_2.png)
+- [Conditional Formatting Rules](rules_manager.png)
+
+### Screenshots
+
+#### Loan Dataset
+![Loan Dataset](ex12_1.png)
+
+#### Conditional Formatting
+![Conditional Formatting](ex12_2.png)
+
+#### Rules Manager and Final Output
+![Rules Manager](rules_manager.png)
+
+### Note
+Custom traffic-light thresholds were implemented using an IF formula due to Excel Online limitations.
+
+---
