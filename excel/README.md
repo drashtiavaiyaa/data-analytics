@@ -23,6 +23,7 @@ data analysis, reporting and spreadsheet management.
 | 17 | Power Query (Basics) | [Open Workbook](recharge_usage.xlsx) |
 | 18 | Power Query – Merging & Appending | [Open Workbook](recharge_sources.xlsx) |
 | 19 | Excel Dashboard Design | [Open Workbook](recharge_dashboard.xlsx) |
+| 21 | Case Study Integration + Mini Dashboard Project | [Open Workbook](expense_dashboard.xlsx) |
 
 ---
 
@@ -754,3 +755,47 @@ Added a revenue contribution chart and dynamic business insights using TEXT and 
 ### Final Dashboard
 
 ![Mobile Recharge Dashboard](dashboard19.png)
+---
+
+---
+
+## Session 21 – Case Study Integration + Mini Dashboard Project
+
+### Workbook
+[Open Expense Dashboard Workbook](expense_dashboard.xlsx)
+
+### Task 1 – Raw Expense Dataset
+
+Created 120 expense records containing dates, categories, amounts and payment modes.
+
+![Raw Expense Data](ex21_1.png)
+
+### Task 2 – Data Cleaning and Validation
+
+Used TRIM, PROPER, VALUE, DATEVALUE and ISNUMBER to clean and validate the dataset.
+
+![Cleaned Expense Data](ex21_2.png)
+
+### Task 3 – Category Mapping and Data Enrichment
+
+Created a category mapping table containing expense groups and spending limits.
+
+![Category Mapping Table](ex21_map.png)
+
+Used XLOOKUP, TEXT, IF and AND to enrich expense records and identify overspending.
+
+![Enriched Expense Data](ex21_3.png)
+
+### Task 4 – Personal Expense Dashboard
+
+Created three KPI cards and two PivotCharts to analyse personal expenses.
+
+- Total Expenses: ₹313,857
+- Average Expense: ₹2,615.48
+- Overspend Count: 41
+- Spending by Category Group
+- Monthly Spending
+
+The payment mode slicer remains on the category_pivot sheet due to difficulties moving it in Excel Online.
+
+![Personal Expense Dashboard](ex21_4.png)
