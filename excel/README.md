@@ -19,6 +19,7 @@ data analysis, reporting and spreadsheet management.
 | 12 | Conditional Formatting | [Open Workbook](nbfc_loans.xlsx) |
 | 13 | Pivot Tables (Part 1: Basics) | [Open Workbook](tiffin_orders.xlsx) |
 | 14 | Pivot Tables (Part 2: Advanced Features) | [Open Workbook](tiffin_advanced.xlsx) |
+| 16 | Pivot Charts and Dashboard | [Workbook](tiffin_charts.xlsx) | [View Details](#session-16--pivot-charts-and-dashboard) |
 
 ---
 
@@ -545,3 +546,51 @@ Applied area and meal type slicers to filter orders for Satellite and Veg.
 Extracted detailed order records using PivotTable drill-down.
 
 ![Drill-down Details](ex14_5.png)
+---
+
+## Session 16 – Pivot Charts and Dashboard
+
+### Workbook
+[Download Excel Workbook](tiffin_charts.xlsx)
+
+### Task 1 – Revenue by Area
+
+Created a PivotTable showing total revenue by area, sorted in descending order, and visualized the results using a bar chart with data labels.
+
+![Revenue by Area](ex16_1.png)
+
+### Task 2 – Monthly Trends
+
+Created a line chart showing monthly order counts by subscription plan.
+
+![Monthly Orders](ex16_2.png)
+
+Created a stacked area chart showing monthly revenue by meal type.
+
+![Monthly Revenue](ex16_3.png)
+
+### Task 3 – Revenue Share
+
+Created a pie chart showing the revenue contribution of Diet, Jain and Veg meal categories.
+
+![Revenue Share](ex16_4.png)
+
+### Task 4 – Tiffin Service Dashboard
+
+Combined all four charts into a single dashboard for visual analysis of revenue, order trends and meal preferences.
+
+![Tiffin Service Dashboard](dashboard.png)
+
+### Key Insights
+
+- Total revenue: INR 1,200,240.
+- Total orders: 400.
+- Maninagar generated the highest revenue.
+- Diet meals contributed the highest overall revenue.
+- Daily plans recorded the highest order count.
+
+### Excel Online Limitation
+
+Shared area and plan slicers connected to all four charts remain incomplete due to Excel Online limitations.
+
+---
