@@ -20,6 +20,7 @@ data analysis, reporting and spreadsheet management.
 | 13 | Pivot Tables (Part 1: Basics) | [Open Workbook](tiffin_orders.xlsx) |
 | 14 | Pivot Tables (Part 2: Advanced Features) | [Open Workbook](tiffin_advanced.xlsx) |
 | 16 | Pivot Charts and Dashboard | [Workbook](tiffin_charts.xlsx) | [View Details](#session-16--pivot-charts-and-dashboard) |
+| 17 | Power Query (Basics) | [Open Workbook](recharge_usage.xlsx) |
 
 ---
 
@@ -592,5 +593,71 @@ Combined all four charts into a single dashboard for visual analysis of revenue,
 ### Excel Online Limitation
 
 Shared area and plan slicers connected to all four charts remain incomplete due to Excel Online limitations.
+
+---
+---
+
+## Session 17 – Power Query (Basics)
+
+### Project: Mobile Recharge Data Cleaning
+
+This session focuses on importing CSV data, removing blank rows and duplicates, transforming columns, correcting data types and refreshing the cleaned dataset.
+
+### Project Files
+
+| File | Access |
+|---|---|
+| Original Excel Workbook | [Open Workbook](recharge_usage.xlsx) |
+| Source CSV Dataset | [Open Dataset](recharge_raw.csv) |
+| Power Query Project | [Download Power BI File](recharge_usage.pbix) |
+
+### Task 1 – Raw Dataset Preparation
+
+Prepared 292 distinct mobile recharge records with 8 duplicate rows and 8 blank rows.
+
+![Raw Dataset](ex17_1.png)
+
+### Task 2 – Data Cleaning
+
+- Imported the CSV dataset.
+- Removed blank rows and duplicate records.
+- Removed the circle column.
+
+![Data Cleaning](ex17_2.png)
+
+### Task 3 – Data Transformation
+
+- Removed the Rs prefix from recharge amounts.
+- Converted recharge amounts to whole numbers.
+- Converted recharge dates using English (India) locale.
+- Renamed the query to recharge_clean.
+
+![Data Transformation](ex17_3.png)
+
+### Task 4 – Data Loading and Refresh
+
+Loaded the cleaned dataset containing 292 records. Added one new record to the source CSV and refreshed the query successfully.
+
+**Before Refresh – 292 Records**
+
+![Before Refresh](ex17_4.png)
+
+**After Refresh – 293 Records**
+
+![After Refresh](ex17_5.png)
+
+### Results
+
+| Metric | Result |
+|---|---:|
+| Original Records | 292 |
+| Duplicate Rows Removed | 8 |
+| Blank Rows Removed | 8 |
+| Cleaned Columns | 5 |
+| Records After Refresh | 293 |
+
+**Tool Used:** Power BI Desktop – Power Query Editor.
+
+Power BI was used as an alternative because the required Power Query Editor was unavailable in Excel Online. Excel-specific Close & Load was not performed.
 
 ---
