@@ -22,6 +22,7 @@ data analysis, reporting and spreadsheet management.
 | 16 | Pivot Charts and Dashboard | [Workbook](tiffin_charts.xlsx) | [View Details](#session-16--pivot-charts-and-dashboard) |
 | 17 | Power Query (Basics) | [Open Workbook](recharge_usage.xlsx) |
 | 18 | Power Query – Merging & Appending | [Open Workbook](recharge_sources.xlsx) |
+| 19 | Excel Dashboard Design | [Open Workbook](recharge_dashboard.xlsx) |
 
 ---
 
@@ -704,3 +705,52 @@ Performed a Left Anti Join to identify five unmatched P999 recharge records.
 Power BI Desktop was used for Power Query transformations due to Excel Online limitations. Final queries were loaded into the Power BI data model instead of an Excel worksheet.
 
 ---
+---
+
+## Session 19 – Excel Dashboard Design
+
+### Workbook
+
+[Open Recharge Dashboard Workbook](recharge_dashboard.xlsx)
+
+### Task 1 – Dashboard Wireframe
+
+Designed a dashboard layout with a header, KPI cards, revenue trends and business insights sections.
+
+![Dashboard Wireframe](ex19_1.png)
+
+### Task 2 – KPI Cards
+
+Created four KPI cards using MIN, MAX, AVERAGE and COUNT functions.
+
+| KPI | Result |
+|---|---:|
+| Minimum Recharge | ₹149 |
+| Maximum Recharge | ₹999 |
+| Average Recharge | ₹353.44 |
+| Total Recharges | 180 |
+
+![KPI Cards](ex19_2.png)
+
+### Task 3 – Revenue Trends
+
+Created a monthly revenue line chart and a donut chart showing revenue share by plan.
+
+![Revenue Trends](ex19_3.png)
+
+### Task 4 – Revenue Contribution and Business Insights
+
+Added a revenue contribution chart and dynamic business insights using TEXT and concatenation formulas.
+
+![Business Insights](ex19_4.png)
+
+### Key Findings
+
+- Total revenue generated: ₹63,620
+- Premium plan generated the highest revenue: ₹28,153
+- April recorded the highest monthly revenue: ₹23,600
+- Total recharges analysed: 180
+
+### Final Dashboard
+
+![Mobile Recharge Dashboard](dashboard19.png)
