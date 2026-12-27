@@ -21,6 +21,7 @@ data analysis, reporting and spreadsheet management.
 | 14 | Pivot Tables (Part 2: Advanced Features) | [Open Workbook](tiffin_advanced.xlsx) |
 | 16 | Pivot Charts and Dashboard | [Workbook](tiffin_charts.xlsx) | [View Details](#session-16--pivot-charts-and-dashboard) |
 | 17 | Power Query (Basics) | [Open Workbook](recharge_usage.xlsx) |
+| 18 | Power Query – Merging & Appending | [Open Workbook](recharge_sources.xlsx) |
 
 ---
 
@@ -659,5 +660,47 @@ Loaded the cleaned dataset containing 292 records. Added one new record to the s
 **Tool Used:** Power BI Desktop – Power Query Editor.
 
 Power BI was used as an alternative because the required Power Query Editor was unavailable in Excel Online. Excel-specific Close & Load was not performed.
+
+---
+## Session 18 – Power Query (Merging & Appending)
+
+### Project Files
+
+- [Source Excel Workbook](recharge_sources.xlsx)
+- [Power BI Project](recharge_sources.pbix)
+
+### Task 1 – Import Source Tables
+
+Imported April, May, June and plan reference tables into Power Query.
+
+![Imported Tables](ex18_1.png)
+
+### Task 2 – Append Queries
+
+Standardized column names and appended three monthly tables into recharge_all containing 180 records.
+
+![Appended Queries](ex18_2.png)
+
+### Task 3 – Merge Queries
+
+Performed a Left Outer Join using plan_code, expanded plan details and replaced missing plan names with Unknown plan.
+
+![Merged Queries](ex18_3.png)
+
+### Task 4 – Identify Unmatched Records
+
+Performed a Left Anti Join to identify five unmatched P999 recharge records.
+
+![Unmatched Records](ex18_4.png)
+
+### Tools Used
+
+- Microsoft Excel Online
+- Power BI Desktop
+- Power Query
+
+### Implementation Note
+
+Power BI Desktop was used for Power Query transformations due to Excel Online limitations. Final queries were loaded into the Power BI data model instead of an Excel worksheet.
 
 ---
