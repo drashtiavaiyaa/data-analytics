@@ -24,6 +24,7 @@ data analysis, reporting and spreadsheet management.
 | 18 | Power Query – Merging & Appending | [Open Workbook](recharge_sources.xlsx) |
 | 19 | Excel Dashboard Design | [Open Workbook](recharge_dashboard.xlsx) |
 | 21 | Case Study Integration + Mini Dashboard Project | [Open Workbook](expense_dashboard.xlsx) |
+| Case Study | Retail Store Sales Dashboard & Analysis | [Open Workbook](kirana_chain.xlsx) |
 
 ---
 
@@ -799,3 +800,72 @@ Created three KPI cards and two PivotCharts to analyse personal expenses.
 The payment mode slicer remains on the category_pivot sheet due to difficulties moving it in Excel Online.
 
 ![Personal Expense Dashboard](ex21_4.png)
+---
+
+## Case Study – Retail Store Sales Dashboard & Analysis
+
+### Project Overview
+
+Analysed sales, revenue and profitability for a fictional Ahmedabad retail chain using Excel and Power Query.
+
+### Project Files
+
+- [Excel Workbook](kirana_chain.xlsx)
+- [Power Query Project](kirana.pbix)
+
+### Task 1 – Raw Dataset Preparation
+
+Created 500 sales records with six additional duplicate records, ten missing outlet values and twelve amounts stored as text.
+
+![Raw Sales Dataset](k1.png)
+
+### Task 2 – Power Query Cleaning
+
+- Removed duplicate records.
+- Replaced missing outlet values.
+- Corrected data types.
+- Calculated revenue and profit.
+- Prepared 500 cleaned sales records.
+
+![Power Query Cleaning](k2.png)
+
+### Task 3 – Data Enrichment
+
+Used XLOOKUP, TEXT and IF functions to assign suppliers, generate month labels and classify profit margins.
+
+![Enriched Sales Data](k3.png)
+
+### Task 4 – Retail Sales Dashboard
+
+Created four KPI cards displaying minimum profit, maximum profit, average profit and total revenue.
+
+Created PivotTables and PivotCharts to analyse profitability across outlets, categories and months.
+
+![Retail Sales Dashboard](k4.png)
+
+### Timeline and Monthly Analysis
+
+Created an interactive date timeline and analysed monthly profitability from January to June 2026.
+
+![Monthly Analysis and Timeline](k5.png)
+
+### Conditional Formatting
+
+Highlighted the five highest-profit individual sales entries using conditional formatting.
+
+![Top Five Profit Values](k6.png)
+
+### Key Findings
+
+- Total cleaned sales records: 500
+- Total profit: ₹189,926.24
+- Analysis period: January to June 2026
+- Profitability analysed across outlets and product categories.
+
+### Implementation Notes
+
+Power BI Desktop was used for Power Query transformations because of Excel Online limitations.
+
+The outlet slicer and date timeline remain on their respective PivotTable worksheets rather than being placed directly on the dashboard.
+
+---
