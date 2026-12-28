@@ -25,6 +25,7 @@ data analysis, reporting and spreadsheet management.
 | 19 | Excel Dashboard Design | [Open Workbook](recharge_dashboard.xlsx) |
 | 21 | Case Study Integration + Mini Dashboard Project | [Open Workbook](expense_dashboard.xlsx) |
 | Case Study | Retail Store Sales Dashboard & Analysis | [Open Workbook](kirana_chain.xlsx) |
+| 2 | Cell Referencing, Named Ranges & Data Validation | [Open Workbook](two_wheeler_listing.xlsx) |
 
 ---
 
@@ -867,5 +868,47 @@ Highlighted the five highest-profit individual sales entries using conditional f
 Power BI Desktop was used for Power Query transformations because of Excel Online limitations.
 
 The outlet slicer and date timeline remain on their respective PivotTable worksheets rather than being placed directly on the dashboard.
+
+---
+---
+
+## Session 2 – Cell Referencing, Named Ranges & Data Validation
+
+### Project File
+
+- [Download Excel Workbook](two_wheeler_listing.xlsx)
+
+### Task 1 – Named Ranges
+
+- Created a lists worksheet containing six brands and ten models.
+- Created a static named range using brand_list.
+- Created a dynamic named range using model_list with INDEX and COUNTA.
+
+![Named Ranges](ex2_1.png)
+
+### Task 2 – Data Validation
+
+Applied validation rules for:
+
+- Brand dropdown list
+- Year between 2010 and 2026
+- Kilometres driven between 0 and 150000
+- Price between INR 15000 and 400000
+
+![Data Validation Error](ex2_2.png)
+
+### Task 3 – Custom Validation
+
+- Restricted listing dates from 1 January 2026 to the current date.
+- Validated listing IDs using AND, LEFT and LEN.
+- Restricted listing IDs to eight characters beginning with TWL-.
+
+### Task 4 – Invalid Data Identification
+
+Created ten test records containing five valid and five deliberately invalid entries.
+
+Used formula-based conditional formatting to highlight invalid cells in red as an alternative to Circle Invalid Data, which is unavailable in Excel Online.
+
+![Invalid Data Identification](validation_circles.png)
 
 ---
