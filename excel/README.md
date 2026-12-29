@@ -27,6 +27,7 @@ data analysis, reporting and spreadsheet management.
 | Case Study | Retail Store Sales Dashboard & Analysis | [Open Workbook](kirana_chain.xlsx) |
 | 2 | Cell Referencing, Named Ranges & Data Validation | [Open Workbook](two_wheeler_listing.xlsx) |
 | 4 | Advanced Filtering & Custom Views | [Open Workbook](fest_registrations.xlsx) |
+| 16 | Data Cleaning Tools & Error Handling | [Open Workbook](coaching_admissions.xlsx) |
 
 ---
 
@@ -964,5 +965,57 @@ Due to Excel Online limitations:
 - Sheet Views were used instead of Custom Views.
 - Column visibility was adjusted manually where necessary.
 - UNIQUE was used to extract distinct college names.
+
+---
+---
+
+## Session 16 – Data Cleaning Tools & Error Handling
+
+### Project File
+
+- [Open Excel Workbook](coaching_admissions.xlsx)
+
+### Task 1 – Raw Dataset Preparation
+
+Created a fictional coaching admissions dataset containing 60 student records, including six duplicate records, inconsistent class labels and three intentional division errors.
+
+### Task 2 – Remove Duplicates and Text to Columns
+
+Removed six duplicate records using student_id and record as matching fields, leaving 54 unique records.
+
+Used Text to Columns with a custom pipe delimiter to separate full_name, class_label and stream.
+
+![Duplicate Removal](ex16_1.png)
+
+![Text to Columns](ex16_2.png)
+
+### Task 3 – Flash Fill
+
+Used Flash Fill to extract first and last names from the full_name column for all 54 student records.
+
+![Flash Fill](ex16_3.png)
+
+### Task 4 – Data Standardization and Error Handling
+
+- Standardized inconsistent class labels to Std 11 using Find and Replace with wildcards.
+- Used the IF function to prevent division by zero.
+- Formatted fee per instalment values to two decimal places.
+- Retained the original raw dataset separately.
+
+![Final Cleaned Dataset](ex16_4.png)
+
+### Final Results
+
+| Metric | Result |
+|---|---|
+| Original records | 60 |
+| Duplicates removed | 6 |
+| Cleaned records | 54 |
+| Division errors corrected | 3 |
+| Remaining errors in cleaned data | 0 |
+
+### Implementation Notes
+
+The Error Checking ribbon tool was unavailable in Excel Online. Division errors were corrected directly using the IF function. Zero was used as a placeholder where no instalments were defined.
 
 ---
