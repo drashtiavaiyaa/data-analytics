@@ -28,6 +28,7 @@ data analysis, reporting and spreadsheet management.
 | 2 | Cell Referencing, Named Ranges & Data Validation | [Open Workbook](two_wheeler_listing.xlsx) |
 | 4 | Advanced Filtering & Custom Views | [Open Workbook](fest_registrations.xlsx) |
 | 16 | Data Cleaning Tools & Error Handling | [Open Workbook](coaching_admissions.xlsx) |
+| 15 | PivotCharts, Slicers & Timelines | [Open Workbook](tiffin_orders.xlsx) |
 
 ---
 
@@ -1017,5 +1018,42 @@ Used Flash Fill to extract first and last names from the full_name column for al
 ### Implementation Notes
 
 The Error Checking ribbon tool was unavailable in Excel Online. Division errors were corrected directly using the IF function. Zero was used as a placeholder where no instalments were defined.
+
+---
+---
+
+## Session 15 – PivotCharts, Slicers & Timelines
+
+### Objective
+Create a dashboard to analyse quarterly revenue and monthly order trends for a tiffin delivery business.
+
+### Excel Workbook
+[Open or download tiffin_orders.xlsx](./tiffin_orders.xlsx)
+
+### Task 1 – Quarterly Revenue PivotChart
+Created a clustered column PivotChart showing quarterly revenue by meal type.
+
+![Quarterly Revenue PivotChart](./ex15_1.png)
+
+### Task 2 – Monthly Order Trend
+Created a second PivotTable and a line PivotChart displaying monthly order counts.
+
+![Quarterly Revenue and Monthly Order Trend](./ex15_2.png)
+
+### Task 3 – Slicers and Timeline
+Added area and plan slicers, configured PivotTable connections and created an order date timeline.
+
+### Task 4 – Final Dashboard
+Designed the Tiffin Orders Overview dashboard with charts, slicers and a timeline.
+
+![Final Tiffin Orders Dashboard](./dash_test.png)
+
+### Tools Used
+- Microsoft Excel Online
+- PivotTables
+- PivotCharts
+- Slicers
+- Timeline
+
 
 ---
