@@ -26,6 +26,7 @@ data analysis, reporting and spreadsheet management.
 | 21 | Case Study Integration + Mini Dashboard Project | [Open Workbook](expense_dashboard.xlsx) |
 | Case Study | Retail Store Sales Dashboard & Analysis | [Open Workbook](kirana_chain.xlsx) |
 | 2 | Cell Referencing, Named Ranges & Data Validation | [Open Workbook](two_wheeler_listing.xlsx) |
+| 4 | Advanced Filtering & Custom Views | [Open Workbook](fest_registrations.xlsx) |
 
 ---
 
@@ -910,5 +911,58 @@ Created ten test records containing five valid and five deliberately invalid ent
 Used formula-based conditional formatting to highlight invalid cells in red as an alternative to Circle Invalid Data, which is unavailable in Excel Online.
 
 ![Invalid Data Identification](validation_circles.png)
+
+---
+---
+
+## Session 4 – Advanced Filtering & Custom Views
+
+### Project File
+
+- [Open Excel Workbook](fest_registrations.xlsx)
+
+### Task 1 – AND Filtering
+
+Created a paid column with 20% of registrations marked as unpaid.
+
+Applied AND criteria to filter records based on:
+
+- Event: Coding
+- Fee: Greater than INR 300
+- Paid: Yes
+
+![AND Filtering](and_filter.png)
+
+### Task 2 – OR Filtering
+
+Created a criteria worksheet and extracted unpaid registrations for Dance or Quiz events into the pending_fee worksheet.
+
+Used FILTER and CHOOSECOLS to extract the required columns.
+
+![OR Filtering](or_filter.png)
+
+### Task 3 – Custom Views
+
+Created two named Sheet Views:
+
+- all_data: All 80 registration records.
+- unpaid_view: 16 unpaid registration records.
+
+![Custom Views](custom_views.png)
+
+### Task 4 – Unique College List
+
+Used SORT and UNIQUE functions to extract a sorted list of distinct college names without duplicate entries.
+
+![Unique College List](unique_colleges.png)
+
+### Implementation Notes
+
+Due to Excel Online limitations:
+
+- Regular filtering and FILTER formulas were used instead of Advanced Filter.
+- Sheet Views were used instead of Custom Views.
+- Column visibility was adjusted manually where necessary.
+- UNIQUE was used to extract distinct college names.
 
 ---
