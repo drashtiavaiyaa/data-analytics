@@ -8,6 +8,7 @@ This repository section contains practical assignments covering statistical conc
 |---|---|---|
 | 2 | Types of Data & Measurement Scales | [Open Workbook](gym_member.xlsx) |
 | 3 | Measures of Central Tendency | [Open Workbook](auto_rickshaw_trips.xlsx) |
+| 04 | Measures of Dispersion | [Open Workbook](auto_rickshaw_trips.xlsx) |
 
 ---
 
@@ -112,5 +113,55 @@ Calculated the percentage difference between mean and median using Excel formula
 ### Formatting Note
 
 The chart gap width adjustment to 0% remains pending due to Excel Online limitations.
+
+---
+---
+
+## Session 4 – Measures of Dispersion
+
+### Workbook
+[Open Excel Workbook](auto_rickshaw_trips.xlsx)
+
+### Objective
+Analyse the variability and consistency of auto-rickshaw trip fares, travel distances and waiting times.
+
+### Task 1 – Range, Variance and Standard Deviation
+
+Calculated the range, sample variance, sample standard deviation and population standard deviation. Compared fare dispersion with and without airport trips.
+
+![Task 1 - Measures of Dispersion](st4_1.png)
+
+### Task 2 – Coefficient of Variation
+
+Calculated the coefficient of variation for fare, distance and waiting time. Ranked the variables according to their consistency.
+
+![Task 2 - Coefficient of Variation](st4_2.png)
+
+### Task 3 – Manual Variance Calculation
+
+Calculated variance manually using squared deviations and compared the result with Excel's statistical functions.
+
+![Task 3 - Variance Verification](st4_3.png)
+
+### Task 4 – Time Band Analysis
+
+Grouped 300 regular trips into Morning, Afternoon and Night categories. Calculated mean fare, standard deviation and coefficient of variation for each group.
+
+Created a bar chart to compare fare variability across time bands.
+
+![Task 4 - Time Band Analysis](st4_4.png)
+
+### Excel Functions Used
+
+- MAX and MIN
+- VAR.S
+- STDEV.S and STDEV.P
+- AVERAGE and AVERAGEIF
+- RANK.EQ
+- DEVSQ
+- SUMPRODUCT
+- COUNTIF
+- SQRT
+- CHOOSE and RANDBETWEEN
 
 ---
