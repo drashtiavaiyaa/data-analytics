@@ -9,6 +9,7 @@ This repository section contains practical assignments covering statistical conc
 | 2 | Types of Data & Measurement Scales | [Open Workbook](gym_member.xlsx) |
 | 3 | Measures of Central Tendency | [Open Workbook](auto_rickshaw_trips.xlsx) |
 | 04 | Measures of Dispersion | [Open Workbook](auto_rickshaw_trips.xlsx) |
+| 05 | Percentiles, Quartiles & Boxplots | [Workbook](auto_rickshaw_trips.xlsx) · [Notebook](fare_boxplot.ipynb) · [Dataset](auto_rickshaw_trips.csv) |
 
 ---
 
@@ -163,5 +164,61 @@ Created a bar chart to compare fare variability across time bands.
 - COUNTIF
 - SQRT
 - CHOOSE and RANDBETWEEN
+
+---
+---
+
+## Session 5 – Percentiles, Quartiles & Boxplots
+
+### Project Files
+
+- [Excel Workbook](auto_rickshaw_trips.xlsx)
+- [CSV Dataset](auto_rickshaw_trips.csv)
+- [Python Notebook](fare_boxplot.ipynb)
+- [Exported Boxplot](fare_by_timeband_boxplot.png)
+
+### Objective
+
+Analyse the distribution of auto-rickshaw fares, identify outliers and compare fare patterns across different time bands using Excel and Python.
+
+### Task 1 – Quartiles and Outlier Detection
+
+Calculated Q1, Q2, Q3, interquartile range, lower and upper fences, and outlier counts for fare, distance and waiting time across 306 trips.
+
+![Quartiles and Outlier Detection](st5_1.png)
+
+### Task 2 – Percentile Analysis
+
+Calculated the 10th, 90th and 95th percentiles, the percentile rank of a ₹250 fare and the number of trips above the 95th percentile.
+
+![Percentile Analysis](st5_2.png)
+
+### Task 3 – Boxplot Using Python
+
+Created a horizontal boxplot using Seaborn and calculated quartiles using Pandas for comparison with Excel results.
+
+![Python Boxplot](st5_3.png)
+
+### Task 4 – Boxplots by Time Band
+
+Compared fare distributions across Morning, Afternoon and Night trips and calculated median fares for each time band.
+
+![Time Band Analysis](st5_4.png)
+
+### Exported Visualization
+
+![Fare Distribution by Time Band](fare_by_timeband_boxplot.png)
+
+### Tools and Functions Used
+
+- Microsoft Excel
+- Google Colab
+- Pandas
+- Matplotlib
+- Seaborn
+- QUARTILE.INC
+- PERCENTILE.INC
+- PERCENTRANK.INC
+- COUNTIF
 
 ---
