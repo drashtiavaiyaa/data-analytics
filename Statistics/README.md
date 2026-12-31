@@ -11,6 +11,7 @@ This repository section contains practical assignments covering statistical conc
 | 04 | Measures of Dispersion | [Open Workbook](auto_rickshaw_trips.xlsx) |
 | 05 | Percentiles, Quartiles & Boxplots | [Workbook](auto_rickshaw_trips.xlsx) · [Notebook](fare_boxplot.ipynb) · [Dataset](auto_rickshaw_trips.csv) |
 | 06 | Probability Basics | [Open Workbook](fest_registrations.xlsx) |
+| 07 | Conditional Probability & Bayes' Theorem | [Open Workbook](fest_registrations.xlsx) |
 
 ---
 
@@ -274,3 +275,29 @@ Calculated the probability of purchasing a T-shirt based on coupon purchases and
 - TEXT
 
 ---
+---
+
+## Session 7 – Conditional Probability & Bayes' Theorem
+
+### Workbook
+[Open Excel Workbook](fest_registration.xlsx)
+
+### Task 1 – Reverse Probability Verification
+Calculated conditional probabilities and verified Bayes' theorem.
+
+![Task 1](st7_1.png)
+
+### Task 2 – Pass Type and Coupon Analysis
+Calculated conditional probabilities and compared coupon purchase ratios using a column chart.
+
+![Task 2](st7_2.png)
+
+### Task 3 – Gate Scanner Analysis
+Calculated expected counts and posterior probabilities using Bayes' theorem.
+
+![Task 3](st7_3.png)
+
+### Task 4 – Simulation of 5,000 Entries
+Simulated entry passes and compared observed probability with theoretical probability.
+
+![Task 4](st7_4.png)
