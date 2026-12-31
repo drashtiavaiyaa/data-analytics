@@ -10,6 +10,7 @@ This repository section contains practical assignments covering statistical conc
 | 3 | Measures of Central Tendency | [Open Workbook](auto_rickshaw_trips.xlsx) |
 | 04 | Measures of Dispersion | [Open Workbook](auto_rickshaw_trips.xlsx) |
 | 05 | Percentiles, Quartiles & Boxplots | [Workbook](auto_rickshaw_trips.xlsx) · [Notebook](fare_boxplot.ipynb) · [Dataset](auto_rickshaw_trips.csv) |
+| 06 | Probability Basics | [Open Workbook](fest_registrations.xlsx) |
 
 ---
 
@@ -220,5 +221,56 @@ Compared fare distributions across Morning, Afternoon and Night trips and calcul
 - PERCENTILE.INC
 - PERCENTRANK.INC
 - COUNTIF
+
+---
+---
+
+## Session 6 – Probability Basics
+
+### Workbook
+
+[Open Excel Workbook](fest_registrations.xlsx)
+
+### Objective
+
+Understand classical, experimental and conditional probability through college fest registrations and dice simulations.
+
+### Task 1 – Fest Registration Dataset
+
+Created a fictional dataset of 400 college fest registrations containing student year, pass type, coupon purchases and T-shirt purchases.
+
+![Fest Registration Dataset](st6_1.png)
+
+### Task 2 – Dice Simulation
+
+Generated all 36 possible outcomes of rolling two dice and simulated 1,000 rolls. Compared classical probabilities with observed frequencies and experimental probabilities.
+
+![Dice Simulation](st6_2.png)
+
+### Task 3 – Addition Rule of Probability
+
+Calculated individual, joint and combined probabilities of coupon and T-shirt purchases. Verified the addition rule using a direct probability calculation.
+
+![Addition Rule](st6_3.png)
+
+### Task 4 – Conditional Probability
+
+Calculated the probability of purchasing a T-shirt based on coupon purchases and all four pass types. Compared conditional probabilities with the overall purchase probability.
+
+![Conditional Probability](st6_4.png)
+
+### Excel Functions Used
+
+- RAND
+- RANDBETWEEN
+- CHOOSE
+- IF
+- COUNTIF
+- COUNTIFS
+- SUMPRODUCT
+- ROUND
+- INT
+- MOD
+- TEXT
 
 ---
