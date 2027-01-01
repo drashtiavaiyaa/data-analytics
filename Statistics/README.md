@@ -12,6 +12,7 @@ This repository section contains practical assignments covering statistical conc
 | 05 | Percentiles, Quartiles & Boxplots | [Workbook](auto_rickshaw_trips.xlsx) · [Notebook](fare_boxplot.ipynb) · [Dataset](auto_rickshaw_trips.csv) |
 | 06 | Probability Basics | [Open Workbook](fest_registrations.xlsx) |
 | 07 | Conditional Probability & Bayes' Theorem | [Open Workbook](fest_registrations.xlsx) |
+| 01 | Introduction to Statistics | [Open Workbook](society_electricity.xlsx) |
 
 ---
 
@@ -301,3 +302,29 @@ Calculated expected counts and posterior probabilities using Bayes' theorem.
 Simulated entry passes and compared observed probability with theoretical probability.
 
 ![Task 4](st7_4.png)
+---
+
+## Session 1 – Introduction to Statistics
+
+### Workbook
+[Open Excel Workbook](society_electricity.xlsx)
+
+### Task 1 – Population Dataset
+Created a dataset of 600 flats and calculated population mean electricity consumption and the percentage of flats consuming above 250 units.
+
+![Population Dataset](st1_1.png)
+
+### Task 2 – Random Sampling
+Generated five random samples of 30 flats each and compared sample statistics with population parameters.
+
+![Random Sampling](st1_2.png)
+
+### Task 3 – Population Estimation
+Estimated total electricity consumption, calculated percentage error and distinguished descriptive statistics from inferential statistics.
+
+![Population Estimation](st1_3.png)
+
+### Task 4 – Sample Means vs Population Mean
+Created a combination chart comparing five sample means against the population mean.
+
+![Sample Means vs Population Mean](st1_4.png)
