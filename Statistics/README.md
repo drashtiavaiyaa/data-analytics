@@ -13,6 +13,7 @@ This repository section contains practical assignments covering statistical conc
 | 06 | Probability Basics | [Open Workbook](fest_registrations.xlsx) |
 | 07 | Conditional Probability & Bayes' Theorem | [Open Workbook](fest_registrations.xlsx) |
 | 01 | Introduction to Statistics | [Open Workbook](society_electricity.xlsx) |
+| 08 | Probability Distributions (Discrete) | [Open Workbook](kirana_stats.xlsx) |
 
 ---
 
@@ -328,3 +329,29 @@ Estimated total electricity consumption, calculated percentage error and disting
 Created a combination chart comparing five sample means against the population mean.
 
 ![Sample Means vs Population Mean](st1_4.png)
+---
+
+## Session 8 – Probability Distributions (Discrete)
+
+### Workbook
+[Open Excel Workbook](kirana_stats.xlsx)
+
+### Task 1 – Bernoulli Distribution
+Generated 200 store bills, calculated the share of UPI payments and verified the Bernoulli mean and variance against actual statistics.
+
+![Bernoulli Distribution](st8_1.png)
+
+### Task 2 – Binomial Distribution
+Calculated individual and cumulative probabilities for 10 bills and visualized the binomial probability distribution.
+
+![Binomial Distribution](st8_2.png)
+
+### Task 3 – Poisson Distribution
+Simulated customer arrivals over 120 days and compared observed relative frequencies with theoretical Poisson probabilities using a clustered column chart.
+
+![Poisson Distribution](st8_3.png)
+
+### Task 4 – Staffing Decision
+Determined the minimum customer capacity required to cover 95% of evenings and compared theoretical and observed probabilities of receiving more than 10 customers.
+
+![Staffing Decision](st8_4.png)
